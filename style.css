@@ -1,0 +1,13 @@
+/* აქ დაწერე შენი სტილები */
+/* მინიშნება: გამოიყენე .completed კლასი შესრულებული დავალებებისთვის */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  /* დაასრულე... */
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
